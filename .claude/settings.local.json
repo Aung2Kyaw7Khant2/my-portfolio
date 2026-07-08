@@ -5,7 +5,8 @@
       "Bash([ -f \"$CHROME\" ])",
       "Bash(echo found *)",
       "Read(//c/Program Files \\(x86\\)/Google/Chrome/Application/**)",
-      "PowerShell(git *)"
+      "PowerShell(git *)",
+      "Bash(git credential *)"
     ]
   }
 }

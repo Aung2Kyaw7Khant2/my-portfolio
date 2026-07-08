@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $tmp = \"C:\\\\Users\\\\MSI\\\\.claude\\\\jobs\\\\e308f65f\\\\tmp\"; $img = [System.Drawing.Image]::FromFile\\(\"$tmp\\\\desktop-full.png\"\\); \"size: $\\($img.Width\\)x$\\($img.Height\\)\"; $cropH = 3600; $y = [Math]::Max\\(0, $img.Height - $cropH\\); $bottom = New-Object System.Drawing.Bitmap\\($img.Width, $cropH\\); $g = [System.Drawing.Graphics]::FromImage\\($bottom\\); $g.DrawImage\\($img, \\(New-Object System.Drawing.Rectangle\\(0,0,$img.Width,$cropH\\)\\), \\(New-Object System.Drawing.Rectangle\\(0,$y,$img.Width,$cropH\\)\\), [System.Drawing.GraphicsUnit]::Pixel\\); $bottom.Save\\(\"$tmp\\\\desktop-bottom.png\"\\); $g.Dispose\\(\\); $bottom.Dispose\\(\\); $img.Dispose\\(\\); \"cropped from y=$y\")",
+      "Bash([ -f \"$CHROME\" ])",
+      "Bash(echo found *)",
+      "Read(//c/Program Files \\(x86\\)/Google/Chrome/Application/**)",
+      "PowerShell(git *)"
+    ]
+  }
+}
